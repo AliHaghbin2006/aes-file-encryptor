@@ -1,0 +1,1 @@
+the science of secure communication, using mathematical algorithms to scramble information (encryption) into unreadable text (ciphertext) to protect it from unauthorized access, ensuring confidentiality, integrity, authenticity, and non-repudiation for digital data, from online banking to secure messaging
