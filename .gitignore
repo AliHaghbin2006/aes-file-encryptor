@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+
+# never commit real keys or encrypted output
+*.enc
+key.txt
+*_decrypted.*
